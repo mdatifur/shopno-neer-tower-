@@ -1,0 +1,10 @@
+node_modules
+.next
+.env*
+!.env.example
+Client Photos
+inspection.jpg
+qa/[0-9].jpg
+*.tsbuildinfo
+*.log
+concepts
